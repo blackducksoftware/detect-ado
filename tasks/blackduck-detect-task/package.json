@@ -25,6 +25,7 @@
   "overrides": {
     "adm-zip": "0.6.1",
     "brace-expansion": "^1.1.21",
+    "cross-spawn": "^7.1.2",
     "http-cache-semantics": "^4.3.0"
   },
   "dependencies": {
